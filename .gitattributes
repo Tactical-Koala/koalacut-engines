@@ -5,3 +5,6 @@ manifest.json.sig  -text
 *.mjs              text eol=lf
 *.yml              text eol=lf
 *.pem              text eol=lf
+updates.json       text eol=lf
+updates.json.sig   -text
+*.bat              text eol=crlf
